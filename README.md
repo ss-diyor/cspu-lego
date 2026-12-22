@@ -1,14 +1,20 @@
-# CSPU · Yangi o‘quv binosi — Lego modeli
+# CSPU — Lego modeli va ochiq dunyo
 
-Chirchiq davlat pedagogika universitetining yangi o‘quv binosi (Matematika, San’atshunoslik va Pedagogika fakultetlari) — brauzerda ishlaydigan interaktiv 3D Lego modeli. [cspu.uz virtual turi](https://cspu.uz/virtual-tur/yangi-bino) asosida yaratilgan.
+Chirchiq davlat pedagogika universiteti va uning atrofi — brauzerda ishlaydigan interaktiv 3D Lego modeli, haqiqiy o‘lchamda (1 stud = 0,5 m). Ichki xonalar [cspu.uz virtual turi](https://cspu.uz/virtual-tur/yangi-bino) asosida yaratilgan.
 
 ## Imkoniyatlar
 - **3D model** — aylantirish, yaqinlashtirish, qavatlarni (1–4) birma-bir ochish
 - **Turdagi 20 ta joy** — ro‘yxatdan yoki xonani bosib kamerani o‘sha joyga uchirish
 - **360° ichki ko‘rinish** — asl turdagi kabi strelkalar bilan joydan joyga o‘tish
-- **Yurish rejimi (Minecraft kabi)** — darvozadan boshlab WASD + sichqoncha bilan yurish, zinalardan chiqish; telefonda joystik
+- **Yurish rejimi (Minecraft kabi)** — darvozadan boshlab bino ichida 4-qavatgacha va shahar ko‘chalarida yurish; mini-xarita, kompas, ko‘cha nomlari; telefonda joystik
+- **Uzoq manzara** — Chirchiq ko‘chalari va haqiqiy relyefdan qurilgan tog‘lar
 
 ## Ishga tushirish
 Bitta `index.html` fayl, three.js CDN'dan yuklanadi. GitHub Pages: *Settings → Pages → Deploy from a branch → `main` / root*.
 
-Joylashuv va o‘lchamlar virtual tur, sun’iy yo‘ldosh va oddiy suratlar asosida taxminiy.
+## Ma’lumot manbalari
+- Ko‘chalar, binolar, kanal, elektr tarmog‘i: © [OpenStreetMap mualliflari](https://www.openstreetmap.org/copyright), ODbL litsenziyasi
+- Relyef: [Mapzen Terrain Tiles](https://github.com/tilezen/joerd/blob/master/docs/attribution.md) (AWS Open Data)
+
+## Taxminiy qismlar
+Amir Temur ko‘chasining narigi tomonidagi hovli uylar va xarita chegarasidan tashqaridagi uylar sun’iy joylashtirilgan. Shahar yeri tekis olingan, haqiqiy nishablik yo‘q.
