@@ -8,6 +8,8 @@ Chirchiq davlat pedagogika universiteti va uning atrofi — brauzerda ishlaydiga
 - **360° ichki ko‘rinish** — asl turdagi kabi strelkalar bilan joydan joyga o‘tish
 - **Yurish rejimi (Minecraft kabi)** — darvozadan boshlab bino ichida 4-qavatgacha va shahar ko‘chalarida yurish; mini-xarita, kompas, ko‘cha nomlari; telefonda joystik
 - **Shahar, 3 × 3 km** — OpenStreetMap asosida ko‘chalar, binolar, kanal va ko‘priklar, ko‘l, temir yo‘l, sanoat hududi, elektr ustunlari
+- **Katta xarita (M)** — surish, yaqinlashtirish, joyga belgi qo‘yish va tanlangan joyga bir zumda o‘tish; telefonda mini-xarita bosiladi
+- **Turizm fakulteti, 1-bino** — Istiqbol ko‘chasidagi bino, darvozasi va hovlisi suratlar asosida
 - **Uzoq manzara** — haqiqiy relyefdan qurilgan tog‘lar
 
 ## Ishga tushirish
